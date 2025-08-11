@@ -1,0 +1,19 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+    background-image: url('../images/site-banner.jpg'); /* add your image later */
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: gold !important;
+}
+
+footer {
+    background-color: #111;
+}
